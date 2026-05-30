@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diego Virgüez | Portafolio Profesional</title>
+    
+    <!-- Librerías de Íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+    
+    <!-- Hoja de estilos -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">DIEGO<span class="header__logo--accent">.</span></div>
+            <nav class="nav">
+                <a href="#about" class="nav__link">Sobre mí</a>
+                <a href="#portfolio" class="nav__link">Proyectos</a>
+                <a href="#contact" class="nav__link nav__link--highlight">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="hero__wrapper">
+                <div class="hero__content">
+                    <h1 class="hero__title">Desarrollador<br>Full Stack</h1>
+                    <p class="hero__subtitle">
+                        Especializado en la creación de aplicaciones y entornos web dinámicos. Transformando lógica compleja en interfaces eficientes.
+                    </p>
+                    <a href="#portfolio" class="btn btn--primary"><i class="fa-code fa-solid"></i>Ver Proyectos</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about" id="about">
+            <div class="about__container">
+                <div class="about__profile-img-conatiner">
+                    <img class="about__profile-img" src="img/Foto_LinkedIn_2.png" alt="">
+                </div>
+                <div class="about__content">
+                    <h2 class="section-title">Sobre mí</h2>
+                    <p class="about__text">
+                        Soy un profesional técnico en programación cursando el grado superior de DAM y un bootcamp de desarrollo web. Me apasiona construir interfaces de usuario escalables y sostenibles.
+                    </p>
+                    <p class="about__text">
+                        Domino tecnologías como HTML, CSS (BEM, Grid), JavaScript, React, Node.js, Python, Java y bases de datos relacionales complejas (Oracle SQL). Mi enfoque es escribir código limpio, mantenible y orientado a resultados.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PORTFOLIO SECTION -->
+        <section class="portfolio" id="portfolio">
+            <div class="portfolio__header">
+                <h2 class="section-title">Proyectos Destacados</h2>
+                <p class="portfolio__desc">Análisis, contexto y desarrollo de soluciones técnicas.</p>
+            </div>
+            
+            <div class="portfolio__grid">
+                <!-- Tarjeta 1 -->
+                <article class="card">
+                    <div class="card__header card__header--dark">
+                        <h3 class="card__title" >Página Web Full Stack</h3>
+                    </div>
+                    <div class="card__body">
+                        <div class="card__tags">
+                            <span class="tag"><i class="devicon-html5-plain colored"></i> HTML</span>
+                            <span class="tag"><i class="devicon-css3-plain colored"></i> CSS</span>
+                            <span class="tag"><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+                            <span class="tag"><i class="devicon-nodejs-plain colored"></i> Node.js</span>
+                            <span class="tag"><i class="devicon-mysql-original colored"></i> MySQL</span>
+                        </div>
+                        <p class="card__text"><strong>Contexto:</strong> Proyecto de prácticas en Atalanta (Ciberseguridad) enfocado en el rediseño integral del sitio web corporativo de la empresa.</p>
+                        <p class="card__text"><strong>Rol: </strong> Desarrollador Frontend dentro de una célula de trabajo de 4 integrantes. Fui responsable de la maquetación responsiva, la optimización de la interfaz y la consistencia visual del sitio</p>
+                        <p class="card__text"><strong>Resultado: </strong> Implementamos con éxito un sistema de ticketing interactivo para la gestión de soporte al usuario. Gracias a la optimización del código y la nueva arquitectura web, incrementamos el tráfico del sitio en un 15%.</p>
+                        <a href="#" class="btn btn--secondary card__btn btn-open-modal"><i class="fa-solid fa-images"></i> Imagenes del proyecto</a>
+                        <a href="https://dezius21.github.io/Atalanta_Grupo3/" target="_blank" class="btn btn--primary card__btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> Ver proyecto</a>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 2 -->
+                <article class="card">
+                    <div class="card__header card__header--dark">
+                        <h3 class="card__title">Galería interactiva</h3>
+                    </div>
+                    <div class="card__body">
+                        <div class="card__tags">
+                            <span class="tag"><i class="devicon-html5-plain colored"></i> HTML</span>
+                            <span class="tag"><i class="devicon-css3-plain colored"></i> CSS</span>
+                            <span class="tag"><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+                        </div>
+                        <p class="card__text"><strong>Contexto: </strong> Proyecto de mi formación (Bootcamp), orientado a evolucionar una plataforma estática de galería de imágenes hacia una aplicación web dinámica (SPA).</p>
+                        <p class="card__text"><strong>Rol: </strong> Desarrollo Frontend individual enfocado en la lógica asíncrona. Fui responsable de planificar y estructurar toda la arquitectura del software desde cero, aplicando principios de POO y modularidad para asegurar un código escalable.</p>
+                        <p class="card__text"><strong>Resultado: </strong> Logré conectar con éxito la interfaz a un servidor remoto mediante una API REST (Fetch API). A través del manejo de promesas y mejoras clave en la experiencia de usuario (estados de carga, confirmación de acciones destructivas y control de errores visual), implementé una persistencia de datos segura y fluida.</p>
+                        <a href="https://github.com/1Diego-Dev/web_project_around_es" target="_blank" class="footer__link"><i class="fa-brands fa-github"></i> Repositorio</a>
+                        <a href="#" class="btn btn--secondary card__btn btn-open-modal"><i class="fa-solid fa-images"></i> Imagenes del proyecto</a>
+                        <a href="https://1diego-dev.github.io/web_project_around_es/" target="_blank" class="btn btn--primary card__btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> Ver proyecto</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER / CONTACT -->
+    <footer class="footer" id="contact">
+        <div class="footer__container">
+            <h2 class="footer__title">¿Iniciamos un proyecto?</h2>
+            <p class="footer__text">Abierto a oportunidades, prácticas profesionales y networking en el sector IT.</p>
+            <div class="footer__links">
+                <a href="mailto:diegoandresvv@gmail.com" class="btn btn--primary"><i class="fa-solid fa-envelope"></i> Enviar Email</a>
+                <a href="https://linkedin.com/in/diego-virguez-dev" target="_blank" class="footer__link"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                <a href="https://github.com/1Diego-Dev" target="_blank" class="footer__link"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ESTRUCTURA DEL MODAL (POPUP) -->
+    <div class="modal" >
+        <div class="modal__content">
+            <button class="modal__close" ><i class="fa-solid fa-xmark"></i></button>
+            <h3 class="modal__title">Galería del Proyecto</h3>
+            
+            <div class="modal__gallery">
+                <img src="img/Atalanta/atalanta1.png" alt="Captura 1" class="modal__img">
+                <img src="img/Atalanta/atalanta2.png" alt="Captura 2" class="modal__img">
+                <img src="img/Atalanta/atalanta3.png" alt="Captura 3" class="modal__img">
+                <img src="img/Atalanta/atalanta4.png" alt="Captura 4" class="modal__img">
+            </div>
+            <div class="modal__info">
+                <p>Vistas de la nueva plataforma web de Atalanta, desarrollada en un equipo de 4 integrantes. El proyecto priorizó la jerarquía visual de los servicios de ciberseguridad, la maquetación responsiva y una arquitectura limpia que incrementó el tráfico del sitio en un 15%.</p>
+            </div>
+            <a href="https://dezius21.github.io/Atalanta_Grupo3/" class="btn btn--primary card__btn" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Visitiar proyecto</a>
+        </div>
+    </div>
+
+    <div class="modal" >
+        <div class="modal__content">
+            <button class="modal__close"><i class="fa-solid fa-xmark"></i></button>
+            <h3 class="modal__title">Galería del Proyecto</h3>
+            
+            <div class="modal__gallery">
+                <img src="img/Arround/arround1.png" alt="Captura 1" class="modal__img">
+                <img src="img/Arround/arround2.png" alt="Captura 2" class="modal__img">
+                <img src="img/Arround/arround3.png" alt="Captura 3" class="modal__img">
+            </div>
+            
+            <div class="modal__info">
+                <p>Implementación del flujo asíncrono mediante JavaScript nativo (Fetch y Promesas) para conectar la interfaz con el servidor remoto, permitiendo la actualización del perfil, el sistema de likes y la persistencia de datos en tiempo real.</p>
+                <a href="https://1diego-dev.github.io/web_project_around_es/" class="btn btn--primary card__btn" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Visitiar proyecto</a>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="index.js"></script>
+</html>
